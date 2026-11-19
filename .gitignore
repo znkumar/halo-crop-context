@@ -1,0 +1,5 @@
+__pycache__/
+runs/depth_dinov2_*.npz
+figures/*.png
+figures/*.pdf
+*.pth
