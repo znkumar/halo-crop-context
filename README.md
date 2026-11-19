@@ -44,8 +44,6 @@ python depth_stats.py
 python examples_run.py dinov2_vitb14_reg
 ```
 
-Each `depth_run.py` call takes roughly ten minutes on one consumer GPU.
-
 ## Scope
 
 This code reproduces Fig. 1, Fig. 2 and the four-backbone table. The ViT-S/14 controls
